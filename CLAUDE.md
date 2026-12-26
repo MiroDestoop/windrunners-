@@ -12,7 +12,7 @@ npm test         # vitest: rules + bots + a 200-game bot simulation (~10 s)
 npm run build    # tsc + vite build to dist/
 ```
 
-`.github/workflows/deploy.yml` publishes `main` to GitHub Pages (`vite.config.ts` has `base: "./"`). There's no GitHub repo yet (see "Ideas").
+`.github/workflows/deploy.yml` publishes every push to `main` to GitHub Pages: https://mirodestoop.github.io/windrunners-/ (`vite.config.ts` has `base: "./"`). Repository: https://github.com/MiroDestoop/windrunners- (note the trailing dash).
 
 ## Rules (current)
 
@@ -55,7 +55,6 @@ Bots: ~10.8 rounds per game, crash on ~22% of turns; easy < normal < bold (bold 
 
 ## Ideas / next steps
 
-- Create a GitHub repo and publish to Pages (ask the user first).
 - Host reload: save the game in the host's storage and reopen the room.
 - NL/EN language toggle (the user is Dutch-speaking).
 - Phone layout, more Bazaar dice, events on spaces, bots that use the jet stream more cleverly.
